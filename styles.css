@@ -4,4 +4,4 @@
 
 .office-list{display:grid;gap:.35rem;margin:.75rem 0}.office{font-size:.95rem}.note{margin:.5rem 0;color:var(--muted);font-size:.875rem}
 
-.quarterly-meetings{font-size:.875rem;color:var(--muted);text-align:center;white-space:nowrap}.events-list>.section-title{margin-top:-.75rem}
+.quarterly-meetings{font-size:2.625rem;color:#000;text-align:center;white-space:normal}.events-list>.section-title{margin-top:-.75rem}
