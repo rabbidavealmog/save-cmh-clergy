@@ -5,3 +5,5 @@
 .office-list{display:grid;gap:.35rem;margin:.75rem 0}.office{font-size:.95rem}.note{margin:.5rem 0;color:var(--muted);font-size:.875rem}
 
 .quarterly-meetings{font-size:1.3125rem;color:#000;text-align:center;white-space:nowrap}.events-list>.section-title{margin-top:-.75rem}
+
+.correspondence-intro{margin:-.5rem 0 1.25rem;color:var(--muted)}.letter-card{max-width:900px;margin:0 auto}.letter-card h3{margin-bottom:1rem}.letter-card p{margin:0 0 1rem}.letter-card address{font-style:normal}.letter-header{margin-bottom:1.5rem}.letter-header p{margin-bottom:1rem}.letter-card .signature{margin-top:1.75rem}.letter-card .cc{margin-top:1.5rem;margin-bottom:0;font-size:.95rem;color:var(--muted)}
